@@ -24,7 +24,7 @@
 <a href="https://www.linkedin.com/in/chinhdng/" target="_blank" rel="noopener noreferrer">
   <img src="https://img.icons8.com/color/48/linkedin.png" alt="linkedin" width="40"/>
 </a>
-<a href="https://www.facebook.com/chinhdang5504" target="_blank" rel="noopener noreferrer">
+<a href="https://www.facebook.com/chinh.tran.372244/" target="_blank" rel="noopener noreferrer">
   <img src="https://img.icons8.com/color/48/facebook.png" alt="facebook" width="40"/>
 </a>
 </p>
